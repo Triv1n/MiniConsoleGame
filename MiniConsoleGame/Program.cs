@@ -7,13 +7,10 @@ internal class Program
         Player player = new Player();
         bool running = true;
 
-        Console.WriteLine("-----------ДОБРО ПОЖАЛОВАТЬ!-----------");
-
-
         while (running)
         {
             Console.Clear();
-            Console.WriteLine("Меню: \n1 - Запуск уровня. 2 - Управление. 3 - Магазин");
+            Console.WriteLine("Menu: \n1 - Start level. 2 - Controls. 3 - Shop");
 
             string Choose = Console.ReadLine();
             switch (Choose)
@@ -31,18 +28,18 @@ internal class Program
                     break;
 
                 default:
-                    Console.WriteLine("Ошибка");
+                    Console.WriteLine("Error");
                     break;
             }
         }
-        Console.WriteLine("\nУровень закрыт!");
+        Console.WriteLine("\nLevel locked!");
         Console.ReadKey();
     }
 
     public static void ShowLevels(Player player)
     {
         Console.Clear();
-        Console.WriteLine($"1 - Первый уровень\n2 - Второй уровень\n3 - Третий уровень\n4 - Четвертый уровень\n5 - Пятый уровень");
+        Console.WriteLine($"1 - First level\n2 - Second level\n3 - Third level\n4 - Fourth level\n5 - Fifth level");
         string LvlChoose = Console.ReadLine();
         switch (LvlChoose)
         {
@@ -54,7 +51,7 @@ internal class Program
                 }
                 else
                 {
-                    Console.WriteLine("Уровень уже пройден!");
+                    Console.WriteLine("Level already completed!");
                     Console.ReadKey();
                 }
                 break;
@@ -66,7 +63,7 @@ internal class Program
                 }
                 else
                 {
-                    Console.WriteLine("Уровень уже пройден!");
+                    Console.WriteLine("Level already completed!");
                     Console.ReadKey();
                 }
                 break;
@@ -78,7 +75,7 @@ internal class Program
                 }
                 else
                 {
-                    Console.WriteLine("Уровень уже пройден!");
+                    Console.WriteLine("Level already completed!");
                     Console.ReadKey();
                 }
                 break;
@@ -90,7 +87,7 @@ internal class Program
                 }
                 else
                 {
-                    Console.WriteLine("Уровень уже пройден!");
+                    Console.WriteLine("Level already completed!");
                     Console.ReadKey();
                 }
                 break;
@@ -102,7 +99,7 @@ internal class Program
                 }
                 else
                 {
-                    Console.WriteLine("Уровень уже пройден!");
+                    Console.WriteLine("Level already completed!");
                     Console.ReadKey();
                 }
                 break;
@@ -114,12 +111,12 @@ internal class Program
                 }
                 else
                 {
-                    Console.WriteLine("Босс уже повержен!");
+                    Console.WriteLine("Boss already defeated!");
                     Console.ReadKey();
                 }
                 break;
             default:
-                Console.WriteLine("Такого уровня не существует");
+                Console.WriteLine("That level does not exist");
                 Console.ReadKey();
                 break;
         }
@@ -128,8 +125,8 @@ internal class Program
     public static void ShowControls()
     {
         Console.Clear();
-        Console.WriteLine("1 - атака. 2 - лечится");
-        Console.WriteLine("Нажмите любую клавишу что бы продолжить...");
+        Console.WriteLine("1 - Attack. 2 - Heal");
+        Console.WriteLine("Press any key to continue...");
         Console.ReadKey();
     }
 
@@ -139,12 +136,12 @@ internal class Program
 
         Console.Clear();
         string shop;
-        Console.WriteLine("----------Магазин-------");
-        Console.WriteLine($"Ваши поинты: {Level.Points}");
+        Console.WriteLine("----------Shop-------");
+        Console.WriteLine($"Your points: {Level.Points}");
 
 
-        Console.WriteLine("\n1 - +5 урон (5 поинтов)");
-        Console.WriteLine("\n2 - +5 здоровье (5 поинтов)");
+        Console.WriteLine("\n1 - +5 damage (5 points)");
+        Console.WriteLine("\n2 - +5 health (5 points)");
         shop = Console.ReadLine();
 
         switch (shop)
@@ -152,29 +149,29 @@ internal class Program
             case "1":
                 if (Level.Points >= 5)
                 {
-                    Console.WriteLine("Куплено");
+                    Console.WriteLine("Purchased");
                     player.PDamage += 5;
                 }
                 else
                 {
-                    Console.WriteLine("Недостаточно поинтов");
+                    Console.WriteLine("Not enough points");
                 }
                 break;
 
             case "2":
                 if (Level.Points >= 5)
                 {
-                    Console.WriteLine("Куплено");
+                    Console.WriteLine("Purchased");
                     player.PHealth += 5;
                 }
                 else
                 {
-                    Console.WriteLine("Недостаточно поинтов");
+                    Console.WriteLine("Not enough points");
                 }
                 break;
 
             default:
-                Console.WriteLine("Такого товара нет!");
+                Console.WriteLine("That item does not exist!");
                 break;
         }
 

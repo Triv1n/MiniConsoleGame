@@ -38,7 +38,7 @@ public class Enemy
 
         while (EnemyCanFight && EnemyHP > 0 && _player.PHealth > 0)
         {
-            Console.WriteLine($"\nВраг атакует тебя! Ваше здоровье: {_player.PHealth}");
+            Console.WriteLine($"\nThe enemy attacks you! Your health: {_player.PHealth}");
             if (_player.PHealth <= 0 || EnemyHP <= 0)
             {
                 _level.Enemywin = true;

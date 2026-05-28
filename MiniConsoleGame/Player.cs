@@ -44,28 +44,28 @@ public class Player
 
                     case ConsoleKey.D1:
                         _enemy.EnemyHP -= PDamage;
-                        Console.WriteLine($"\nВы атаковали врага! Его здоровье {_enemy.EnemyHP}");
+                        Console.WriteLine($"\nYou attacked the enemy! Its health is {_enemy.EnemyHP}");
                         break;
 
                     case ConsoleKey.D2:
                         if (PHealth >= 90)
                         {
-                            Console.WriteLine($"\nЗдоровье полное! Ваше здоровье: {PHealth}");
+                            Console.WriteLine($"\nHealth is full! Your health: {PHealth}");
                         }
                         else
                         {
-                            Console.WriteLine($"\nЗдоровье пополнено! Ваше здоровье: {PHealth}");
+                            Console.WriteLine($"\nHealth restored! Your health: {PHealth}");
                             sPHealth();
                         }
                         break;
                     default:
-                        Console.WriteLine("\nОшибка!");
+                        Console.WriteLine("\nError!");
                         break;
                 }
             }
             if (_enemy.EnemyHP <= 0)
             {
-                Console.WriteLine($"\nВраг повержен! Осталось {_enemy.EnemiesCount - 1}");
+                Console.WriteLine($"\nEnemy defeated! Remaining: {_enemy.EnemiesCount - 1}");
                 _level.StopEnemyFight();
                 _enemy.EnemiesCount--;
                 break;
@@ -74,7 +74,7 @@ public class Player
             {
                 _enemy.EnemyCanFight = false;
                 _level.Enemywin = true;
-                Console.WriteLine("\nВы проиграли!");
+                Console.WriteLine("\nYou lost!");
                 break;
             }
         }

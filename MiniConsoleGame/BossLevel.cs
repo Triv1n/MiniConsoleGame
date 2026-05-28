@@ -9,16 +9,16 @@ namespace MiniConsoleGame
         public BossLevel(Player player) : base(player) { }
         public override void StartLevel()
         {
-            number = 6; //номер уровня
-            SetDifficulty(6); // установление сложности
+            number = 6;
+            SetDifficulty(6);
 
-            SpawnEnemies(); // спавн врагов
+            SpawnEnemies();
 
-            ReloadEnemyHP(); // восстановление врага
+            ReloadEnemyHP();
 
-            Console.WriteLine("Перед вами Босс! Сможете ли победить его?");
-            FightInfo(); // отчет о начале боя
-            FightSystem(); // бой
+            Console.WriteLine("Boss is in front of you! Can you defeat it?");
+            FightInfo();
+            FightSystem();
 
             while (_enemy.EnemiesCount > 0 && !Enemywin)
             {
@@ -29,8 +29,8 @@ namespace MiniConsoleGame
             if (!Enemywin)
             {
 
-                Console.WriteLine($"\nВы убили босса! Поздравляю");
-                Console.WriteLine("Нажмите любую клавишу для продолжения...");
+                Console.WriteLine($"\nYou defeated the boss! Congratulations");
+                Console.WriteLine("Press any key to continue...");
             }
             StopLevel();
         }

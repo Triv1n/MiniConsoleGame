@@ -9,16 +9,16 @@ namespace MiniConsoleGame
         public FourthLevel(Player player) : base(player) { }
         public override void StartLevel()
         {
-            number = 4; //номер уровня
-            SetDifficulty(4); // установление сложности
+            number = 4;
+            SetDifficulty(4);
 
-            SpawnEnemies(); // спавн врагов
+            SpawnEnemies();
 
-            ReloadEnemyHP(); // восстановление врага
+            ReloadEnemyHP();
 
-            IStartLevel(); // начальный текст
-            FightInfo(); // отчет о начале боя
-            FightSystem(); // бой
+            IStartLevel();
+            FightInfo();
+            FightSystem();
 
             while (_enemy.EnemiesCount > 0 && !Enemywin)
             {
@@ -28,8 +28,8 @@ namespace MiniConsoleGame
             if (!Enemywin)
             {
 
-                Console.WriteLine($"\nВы прошли {number} уровень! Поздравляю");
-                Console.WriteLine("Нажмите любую клавишу для продолжения...");
+                Console.WriteLine($"\nYou completed level {number}! Congratulations");
+                Console.WriteLine("Press any key to continue...");
             }
             StopLevel();
         }

@@ -11,16 +11,16 @@ public class FirstLevel : Level
     public override void StartLevel()
     {
         Enemywin = false;
-        number = 1; //номер уровня
-        SetDifficulty(1); // установление сложности
+        number = 1;
+        SetDifficulty(1);
 
-        SpawnEnemies(); // спавн врагов
+        SpawnEnemies();
 
-        ReloadEnemyHP(); // восстановление врага
+        ReloadEnemyHP();
 
-        IStartLevel(); // начальный текст
-        FightInfo(); // отчет о начале боя
-        FightSystem(); // бой
+        IStartLevel();
+        FightInfo();
+        FightSystem();
 
         while (_enemy.EnemiesCount > 0 && !Enemywin)
         {
@@ -30,8 +30,8 @@ public class FirstLevel : Level
         if (!Enemywin)
         {
 
-            Console.WriteLine($"\nВы прошли {number} уровень! Поздравляю");
-            Console.WriteLine("Нажмите любую клавишу для продолжения...");
+            Console.WriteLine($"\nYou completed level {number}! Congratulations");
+            Console.WriteLine("Press any key to continue...");
         }
         StopLevel();
     }

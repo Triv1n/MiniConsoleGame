@@ -57,7 +57,7 @@ public class Level
 
     public void FightInfo()
     {
-        Console.WriteLine("\nБитва начнется через: ");
+        Console.WriteLine("\nBattle starts in: ");
         for (int i = 4; i >= 1; i--)
         {
             Console.WriteLine(i);
@@ -127,15 +127,15 @@ public class Level
     public void IStartLevel()
     {
         Console.Clear();
-        Console.WriteLine($"\nУровень запущен! Уровень: {number} Сложность: {Difficulty}");
+        Console.WriteLine($"\nLevel started! Level: {number} Difficulty: {Difficulty}");
         Thread.Sleep(1000);
-        Console.WriteLine($"\nВы появились на {number} уровне крепости, пройдите все 5 уровень что бы добратся до вершины и стать новым королем!");
+        Console.WriteLine($"\nYou have spawned on level {number} of the fortress, complete all 5 levels to reach the top and become the new king!");
         Thread.Sleep(1000);
-        Console.WriteLine($"\nВрагов на уровне {_enemy.EnemiesCount}");
+        Console.WriteLine($"\nEnemies on the level: {_enemy.EnemiesCount}");
         Thread.Sleep(1000);
-        Console.WriteLine($"\nВаше здороье: {_player.PHealth} Ваш урон: {_player.PDamage}");
+        Console.WriteLine($"\nYour health: {_player.PHealth} Your damage: {_player.PDamage}");
 
-        Console.WriteLine($"\nПеред вами встает противник. Его здоровье {_enemy.EnemyHP}.");
+        Console.WriteLine($"\nAn enemy stands before you. Its health is {_enemy.EnemyHP}.");
         Thread.Sleep(1000);
     }
 
@@ -144,7 +144,7 @@ public class Level
     {
         ReloadEnemyHP();
         Thread.Sleep(1000);
-        Console.WriteLine($"\nПеред вами новый противник! Его здоровье {_enemy.EnemyHP}.");
+        Console.WriteLine($"\nA new enemy is in front of you! Its health is {_enemy.EnemyHP}.");
         FightInfo();
         FightSystem();
     }
